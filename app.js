@@ -76,7 +76,6 @@ app.put("/tasks/:id", (req, res) => {
 
 
 // Implement DELETE /tasks/:id: Delete a task by its ID.
-
 app.delete("/tasks/:id", (req, res) => {
     const id = parseInt(req.params.id);
 
